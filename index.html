@@ -1,247 +1,228 @@
-< 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080d18">
-<title>xDEV | PS5 Player Hub</title>
+<meta name="theme-color" content="#080b12">
+<title>xDEV.BEST — GTA Online Hub</title>
 <style>
 :root {
-  --bg:#080d18;
-  --panel:#101a2b;
-  --blue:#168cff;
-  --light:#65b5ff;
-  --text:#f2f7ff;
-  --muted:#91a4bd;
-  --border:#1d3452;
+ --bg:#080b12;--panel:#111722;--blue:#168cff;
+ --border:#26364b;--muted:#9ba9ba;--white:#f5f8ff;
 }
 *{box-sizing:border-box}
-body{
- margin:0;background:var(--bg);color:var(--text);
- font-family:Arial,Helvetica,sans-serif;
-}
-header{
- height:65px;padding:0 20px;display:flex;
- align-items:center;justify-content:space-between;
- background:#0b1423;border-bottom:1px solid var(--border);
- position:sticky;top:0;z-index:5;
-}
-.logo{font-size:25px;font-weight:900;letter-spacing:2px;color:var(--blue)}
-.logo span{color:white}
-.menu{background:none;border:1px solid var(--border);
- color:white;padding:9px 13px;border-radius:8px;font-size:20px}
-main{max-width:1100px;margin:auto;padding:22px 16px 100px}
-.welcome{
- padding:25px;border:1px solid var(--border);border-radius:15px;
- background:linear-gradient(130deg,#102b4c,#101a2b 65%);
-}
-.eyebrow{color:var(--light);font-size:12px;letter-spacing:2px;font-weight:bold}
-h1{font-size:30px;margin:12px 0}
-p{color:var(--muted);line-height:1.6}
-.status{display:inline-flex;align-items:center;gap:8px;
- border:1px solid var(--border);padding:9px 12px;
- border-radius:30px;font-size:12px;color:var(--muted)}
-.dot{height:8px;width:8px;background:#f0b44d;border-radius:50%}
-.actions{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:20px 0}
-.action{
- background:var(--panel);border:1px solid var(--border);
- border-radius:12px;padding:17px;text-align:left;color:white;
- cursor:pointer;min-height:105px;
-}
-.action strong{display:block;color:var(--light);margin-bottom:9px;font-size:15px}
-.action small{color:var(--muted);line-height:1.5}
-.section{margin-top:30px}
-.section h2{font-size:19px}
-.card{
- background:var(--panel);border:1px solid var(--border);
- border-radius:13px;padding:19px;margin-top:13px;
-}
-label{display:block;color:var(--muted);font-size:13px;margin:15px 0 7px}
-input{
- width:100%;padding:14px;background:#080f1c;
- color:white;border:1px solid var(--border);
- border-radius:8px;font-size:16px;outline:none;
-}
+body{margin:0;background:var(--bg);color:var(--white);
+ font-family:Arial,sans-serif}
+header{padding:18px 20px;background:#0d1420;
+ border-bottom:1px solid var(--border);
+ display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:26px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--blue)}
+button{cursor:pointer;font:inherit}
+.menu{background:transparent;color:white;border:1px solid var(--border);
+ border-radius:9px;padding:10px 15px}
+main{max-width:950px;margin:auto;padding:20px 16px 100px}
+.intro{padding:20px 4px}
+.eyebrow{color:#65b5ff;font-size:12px;letter-spacing:3px;font-weight:bold}
+h1{font-size:29px;margin:12px 0}
+p{color:var(--muted);line-height:1.55}
+input{width:100%;padding:14px;background:#0a101a;
+ border:1px solid var(--border);border-radius:9px;
+ color:white;font-size:16px;outline:none}
 input:focus{border-color:var(--blue)}
-button.primary{
- width:100%;padding:14px;background:var(--blue);
- color:white;border:0;border-radius:8px;
- font-weight:bold;font-size:15px;margin-top:15px;cursor:pointer;
-}
-button.secondary{
- padding:11px 15px;background:#172b44;color:white;
- border:1px solid var(--border);border-radius:8px;cursor:pointer;
-}
-.nav{
- position:fixed;bottom:0;left:0;right:0;
- background:#0b1423;border-top:1px solid var(--border);
- display:flex;justify-content:space-around;padding:12px 3px;
- z-index:6;
-}
-.nav button{
- background:none;border:0;color:var(--muted);
- font-size:11px;cursor:pointer;padding:5px;
-}
-.nav button.active{color:var(--light)}
-.nav span{display:block;font-size:19px;margin-bottom:4px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:12px 0;
+ scrollbar-width:none}
+.tabs button{flex-shrink:0;background:transparent;
+ color:#aab7c8;border:1px solid transparent;
+ border-radius:9px;padding:12px 15px}
+.tabs button.active{background:#183453;color:#65b5ff;
+ border-color:#245a8e}
+.controls{display:flex;gap:20px;padding:15px 0;
+ border-bottom:1px solid var(--border)}
+.controls button{background:none;border:0;color:#dce8f8}
+.connection{margin:17px -16px;padding:14px 16px;
+ border-top:1px solid var(--border);
+ border-bottom:1px solid var(--border);
+ display:flex;align-items:center;justify-content:space-between}
+.status{border:1px solid var(--border);border-radius:20px;
+ padding:8px 12px;font-size:13px;color:var(--muted)}
+.dot{display:inline-block;width:8px;height:8px;
+ border-radius:50%;background:#e5ae49;margin-right:7px}
+.primary{background:var(--blue);color:white;border:0;
+ padding:11px 18px;border-radius:8px;font-weight:bold}
 .page{display:none}
 .page.active{display:block}
-.code{
- font-size:36px;font-weight:900;letter-spacing:8px;
- text-align:center;color:var(--light);padding:20px 0;
-}
-.notice{
- background:#18273a;border:1px solid var(--border);
- padding:12px;border-radius:8px;color:var(--muted);
- font-size:12px;line-height:1.6;margin-top:15px;
-}
-.item{
- padding:14px 0;border-bottom:1px solid var(--border);
- display:flex;justify-content:space-between;align-items:center;
-}
-.item:last-child{border:0}
-footer{text-align:center;color:#637790;font-size:12px;padding:30px}
-@media(min-width:700px){
- .actions{grid-template-columns:repeat(4,1fr)}
- h1{font-size:38px}
- main{padding-top:35px}
-}
+h2{font-size:23px;margin:25px 0 17px}
+.card{background:var(--panel);border:1px solid var(--border);
+ border-radius:12px;padding:18px;margin:12px 0}
+.card h3{margin:0 0 9px;font-size:17px}
+.card p{margin:0}
+.feature{background:#151e2b;border:1px solid var(--border);
+ border-radius:11px;padding:18px;margin:12px 0}
+.feature b{display:block;margin-bottom:8px}
+.feature small{color:var(--muted);line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.grid button{background:var(--panel);border:1px solid var(--border);
+ color:white;text-align:left;padding:17px;border-radius:11px}
+.grid button strong{display:block;color:#65b5ff;margin-bottom:8px}
+.bottom{position:fixed;bottom:0;left:0;right:0;
+ display:flex;justify-content:space-around;gap:3px;
+ background:#0d1420;border-top:1px solid var(--border);
+ padding:10px 2px calc(10px + env(safe-area-inset-bottom))}
+.bottom button{background:none;border:0;color:#98a8bb;
+ font-size:11px;min-width:0}
+.bottom button.active{color:#65b5ff}
+.bottom span{display:block;font-size:19px;margin-bottom:5px}
+.notice{font-size:12px;color:var(--muted);line-height:1.6;
+ background:#101a29;padding:13px;border-radius:9px;margin-top:14px}
+.row{display:flex;justify-content:space-between;
+ align-items:center;padding:13px 0;border-bottom:1px solid var(--border)}
+.row:last-child{border:0}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
 <header>
- <div class="logo">xDEV<span>.BEST</span></div>
- <button class="menu" onclick="showPage('profile')">☰</button>
+ <div class="logo"><span>xDEV</span>.BEST</div>
+ <button class="menu" onclick="show('account')">☰</button>
 </header>
-
 <main>
- <div class="page active" id="home">
-  <div class="welcome">
-   <div class="eyebrow">PLAYSTATION COMMUNITY HUB</div>
-   <h1>Welcome to xDEV</h1>
-   <p>Your PS5 player dashboard. Your tools, resources and community in one place.</p>
-   <div class="status"><span class="dot"></span> PS5 not connected</div>
-  </div>
-
-  <div class="actions">
-   <button class="action" onclick="showPage('player')">
-    <strong>◈ PLAYER</strong><small>View your player dashboard</small>
-   </button>
-   <button class="action" onclick="showPage('connect')">
-    <strong>⌁ CONNECT PS5</strong><small>Open the pairing interface</small>
-   </button>
-   <button class="action" onclick="showPage('payloads')">
-    <strong>▣ RESOURCES</strong><small>Manage your ELF resources</small>
-   </button>
-   <button class="action" onclick="showPage('community')">
-    <strong>◎ COMMUNITY</strong><small>Explore the xDEV community</small>
-   </button>
-  </div>
-
-  <div class="section">
-   <h2>Connection overview</h2>
-   <div class="card">
-    <div class="item"><span>Console status</span><span class="status">Not connected</span></div>
-    <div class="item"><span>Player account</span><span>Guest</span></div>
-    <div class="item"><span>Platform</span><span>PS5</span></div>
-   </div>
-  </div>
+ <div class="intro">
+  <div class="eyebrow">PLAYSTATION COMMUNITY HUB</div>
+  <h1>Welcome to xDEV</h1>
+  <p>Your GTA Online companion dashboard.</p>
  </div>
 
- <div class="page" id="player">
-  <div class="eyebrow">YOUR ACCOUNT</div>
-  <h1>Player Dashboard</h1>
-  <div class="card">
-   <h2>Guest Player</h2>
-   <p>Your xDEV player profile will appear here.</p>
-   <div class="item"><span>Username</span><b>Guest</b></div>
-   <div class="item"><span>Console</span><b>Not connected</b></div>
-   <div class="item"><span>Account status</span><b>Guest mode</b></div>
-  </div>
-  <div class="notice">Account registration and saved player profiles will be enabled when the backend is connected.</div>
+ <input id="search" placeholder="Search xDEV..." oninput="filterCards()">
+
+ <nav class="tabs" id="tabs">
+  <button class="active" onclick="category('profiles',this)">♧ Profiles</button>
+  <button onclick="category('files',this)">▤ Files</button>
+  <button onclick="category('account',this)">♙ Account</button>
+  <button onclick="category('activity',this)">☷ Activity</button>
+ </nav>
+
+ <div class="controls">
+  <button onclick="setMessage('Reconnect requires an established PS5 session.')">Reconnect</button>
+  <button onclick="setMessage('No active xDEV session to stop.')">Stop xDEV</button>
  </div>
 
- <div class="page" id="connect">
-  <div class="eyebrow">CONSOLE CONNECTION</div>
-  <h1>Connect your PS5</h1>
-  <div class="card">
-   <h2>Device pairing</h2>
-   <p>Enter the pairing code provided by a compatible xDEV console-side component.</p>
-   <label for="paircode">Six-digit pairing code</label>
-   <input id="paircode" type="text" inputmode="numeric" maxlength="6" placeholder="000000">
-   <button class="primary" onclick="pairDemo()">SUBMIT PAIRING CODE</button>
-   <div id="pairmessage" class="notice">No console connection has been established.</div>
-  </div>
-  <div class="notice">
-   This is currently a user-interface preview. It does not communicate with a PS5 or execute an ELF payload. A verified console-side service and secure backend are required.
-  </div>
+ <div class="connection">
+  <span class="status"><i class="dot"></i>Not connected</span>
+  <button class="primary" onclick="show('connect')">Connect</button>
  </div>
 
- <div class="page" id="payloads">
-  <div class="eyebrow">RESOURCE CENTER</div>
-  <h1>ELF Resources</h1>
+ <section id="profiles" class="page active">
+  <h2>Profiles</h2>
   <div class="card">
-   <h2>Payload manager</h2>
-   <p>Manage information about compatible homebrew resources.</p>
-   <div class="item"><span>Resource catalogue</span><span>Coming soon</span></div>
-   <div class="item"><span>ELF compatibility</span><span>Not verified</span></div>
-   <div class="item"><span>Downloads</span><span>Coming soon</span></div>
+   <h3>Player profiles</h3>
+   <p>Organise your saved player information and profile files.</p>
   </div>
-  <div class="notice">No payload is executed or downloaded by this preview. Only verified, trusted resources should be added.</div>
- </div>
+  <div class="grid">
+   <button onclick="show('player')"><strong>♙ Player</strong>Player information</button>
+   <button onclick="show('outfits')"><strong>♧ Outfits</strong>Outfit file library</button>
+   <button onclick="show('cars')"><strong>▱ Cars</strong>Vehicle file library</button>
+   <button onclick="show('stats')"><strong>▥ Stats</strong>Profile statistics</button>
+   <button onclick="show('unlocks')"><strong>◇ Unlocks</strong>Progress information</button>
+   <button onclick="show('session')"><strong>◎ Session</strong>Session information</button>
+  </div>
+ </section>
 
- <div class="page" id="community">
-  <div class="eyebrow">xDEV NETWORK</div>
-  <h1>Community</h1>
+ <section id="files" class="page">
+  <h2>Files</h2>
   <div class="card">
-   <h2>Welcome to the community</h2>
-   <p>Player discussions, announcements, tutorials and updates will be available here.</p>
-   <div class="item"><span>Community feed</span><b>Coming soon</b></div>
-   <div class="item"><span>Guides</span><b>Coming soon</b></div>
-   <div class="item"><span>Announcements</span><b>Coming soon</b></div>
+   <h3>Your file library</h3>
+   <p>Keep track of your own uploaded and exported files.</p>
+   <div class="row"><span>Saved profiles</span><b>0</b></div>
+   <div class="row"><span>Uploaded files</span><b>0</b></div>
+   <p>File uploads will be enabled after secure storage is configured.</p>
   </div>
- </div>
+ </section>
 
- <div class="page" id="profile">
-  <div class="eyebrow">ACCOUNT SETTINGS</div>
-  <h1>My Account</h1>
+ <section id="account" class="page">
+  <h2>Account</h2>
   <div class="card">
-   <h2>Guest access</h2>
-   <p>Account registration and secure login will be added with the backend.</p>
-   <button class="secondary" onclick="showPage('home')">BACK TO HOME</button>
+   <h3>xDEV account</h3>
+   <p>Account registration, login and device management.</p>
+   <button class="primary" onclick="setMessage('Account service is not configured yet.')">Account login</button>
   </div>
+ </section>
+
+ <section id="activity" class="page">
+  <h2>Activity</h2>
+  <div class="card">
+   <h3>Recent activity</h3>
+   <p id="activityMessage">No activity recorded yet.</p>
+  </div>
+ </section>
+
+ <section id="connect" class="page">
+  <h2>Connect PS5</h2>
+  <div class="card">
+   <h3>Device pairing</h3>
+   <p>Enter a pairing code supplied by a compatible, authorised console-side service.</p>
+   <input id="code" inputmode="numeric" maxlength="6" placeholder="Six-digit code">
+   <button class="primary" style="width:100%;margin-top:12px"
+    onclick="pair()">Submit code</button>
+   <div class="notice" id="pairMessage">No console connection established.</div>
+  </div>
+  <div class="notice">Pairing is a visual placeholder. A verified console service and secure backend are required for real connections.</div>
+ </section>
+
+ <section id="player" class="page"><h2>Player</h2><div class="card"><p>Player profile information will appear here after a supported connection is configured.</p></div></section>
+ <section id="outfits" class="page"><h2>Outfits</h2><div class="card"><p>Personal outfit file organisation.</p></div></section>
+ <section id="cars" class="page"><h2>Cars</h2><div class="card"><p>Personal vehicle profile files.</p></div></section>
+ <section id="stats" class="page"><h2>Stats</h2><div class="card"><p>View and organise saved profile statistics.</p></div></section>
+ <section id="unlocks" class="page"><h2>Unlocks</h2><div class="card"><p>Track legitimate game progression and achievements.</p></div></section>
+ <section id="session" class="page"><h2>Session</h2><div class="card"><p>View connection and session status.</p></div></section>
+
+ <div class="notice" id="message" aria-live="polite">
+  xDEV preview — account services and PS5 integration are not yet connected.
  </div>
 </main>
 
-<nav class="nav">
- <button class="active" data-page="home" onclick="showPage('home')"><span>⌂</span>Home</button>
- <button data-page="player" onclick="showPage('player')"><span>◈</span>Player</button>
- <button data-page="connect" onclick="showPage('connect')"><span>⌁</span>Connect</button>
- <button data-page="payloads" onclick="showPage('payloads')"><span>▣</span>Resources</button>
- <button data-page="profile" onclick="showPage('profile')"><span>◎</span>Account</button>
+<nav class="bottom">
+ <button class="active" onclick="show('profiles',this)"><span>⌂</span>Home</button>
+ <button onclick="show('player',this)"><span>♙</span>Player</button>
+ <button onclick="show('connect',this)"><span>⌁</span>Connect</button>
+ <button onclick="show('files',this)"><span>▤</span>Files</button>
+ <button onclick="show('account',this)"><span>◎</span>Account</button>
 </nav>
 
-<footer>xDEV.BEST · Independent PS5 community project</footer>
-
 <script>
-function showPage(name){
- document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
- document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
- const page=document.getElementById(name);
- if(page) page.classList.add('active');
- const button=document.querySelector('[data-page="'+name+'"]');
- if(button) button.classList.add('active');
+const pages=['profiles','files','account','activity','connect',
+ 'player','outfits','cars','stats','unlocks','session'];
+
+function show(id,button){
+ pages.forEach(p=>document.getElementById(p).classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ document.querySelectorAll('.bottom button').forEach(b=>b.classList.remove('active'));
+ if(button && button.closest('.bottom')) button.classList.add('active');
  window.scrollTo(0,0);
 }
-function pairDemo(){
- const code=document.getElementById('paircode').value.trim();
- const message=document.getElementById('pairmessage');
+function category(id,button){
+ document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
+ button.classList.add('active');
+ show(id);
+}
+function setMessage(msg){
+ document.getElementById('message').textContent=msg;
+}
+function pair(){
+ const code=document.getElementById('code').value.trim();
+ const msg=document.getElementById('pairMessage');
  if(!/^[0-9]{6}$/.test(code)){
-  message.textContent='Please enter a valid six-digit code.';
+  msg.textContent='Please enter a valid six-digit code.';
   return;
  }
- message.textContent='Pairing interface preview only. No PS5 connection has been made.';
+ msg.textContent='Preview only: no PS5 connection has been made.';
+}
+function filterCards(){
+ const q=document.getElementById('search').value.toLowerCase();
+ document.querySelectorAll('.grid button').forEach(card=>{
+  card.style.display=card.textContent.toLowerCase().includes(q)?'':'none';
+ });
 }
 </script>
 </body>
