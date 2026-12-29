@@ -232,7 +232,6 @@ h2{font-size:23px;margin:25px 0 17px}
  <button onclick="show('account',this)"><span>◎</span>Account</button>
 </nav>
 
-
 function connectPS5() {
   const ip = document.getElementById('ps5ip').value.trim();
   const status = document.getElementById('ps5status');
@@ -254,9 +253,7 @@ function connectPS5() {
 }
 
 function reconnectPS5() {
-  connectPS5();
-}
-<script>
+  connectPS5();<script>
 const pages=['profiles','files','account','activity','connect',
  'player','outfits','cars','stats','unlocks','session'];
 
