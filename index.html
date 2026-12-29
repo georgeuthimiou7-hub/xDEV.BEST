@@ -140,7 +140,49 @@ h2{font-size:23px;margin:25px 0 17px}
   </div>
  </section>
 
- <section id="account" class="page">
+ 
+<section id="connect" class="page">
+  <h2>Connect your PS5</h2>
+
+  <div class="card">
+    <h3>Console connection</h3>
+    <p>Your phone and PS5 must be connected to the same Wi-Fi network.</p>
+
+    <label for="ps5ip">PS5 IP address</label>
+    <input
+      id="ps5ip"
+      type="text"
+      inputmode="decimal"
+      placeholder="192.168.1.100"
+      autocomplete="off"
+    >
+
+    <button class="primary"
+      style="width:100%;margin-top:14px"
+      onclick="connectPS5()">
+      CONNECT TO PS5
+    </button>
+
+    <button class="secondary"
+      style="width:100%;margin-top:10px"
+      onclick="reconnectPS5()">
+      RECONNECT
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>Connection status</h3>
+    <div id="ps5status">● Not connected</div>
+    <p id="ps5message">Enter your PS5 IP address to begin.</p>
+  </div>
+
+  <div class="notice">
+    This screen currently validates the IP address only.
+    Real PS5 communication requires a compatible console
+    service and its documented connection protocol.
+  </div>
+</section>
+
   <h2>Account</h2>
   <div class="card">
    <h3>xDEV account</h3>
