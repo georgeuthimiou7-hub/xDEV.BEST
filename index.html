@@ -3,290 +3,255 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080b12">
-<title>xDEV.BEST — GTA Online Hub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050914">
+<title>xDEV | PS5 Connection</title>
+
 <style>
-:root {
- --bg:#080b12;--panel:#111722;--blue:#168cff;
- --border:#26364b;--muted:#9ba9ba;--white:#f5f8ff;
+* {
+  box-sizing: border-box;
 }
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--white);
- font-family:Arial,sans-serif}
-header{padding:18px 20px;background:#0d1420;
- border-bottom:1px solid var(--border);
- display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:26px;font-weight:900;letter-spacing:2px}
-.logo span{color:var(--blue)}
-button{cursor:pointer;font:inherit}
-.menu{background:transparent;color:white;border:1px solid var(--border);
- border-radius:9px;padding:10px 15px}
-main{max-width:950px;margin:auto;padding:20px 16px 100px}
-.intro{padding:20px 4px}
-.eyebrow{color:#65b5ff;font-size:12px;letter-spacing:3px;font-weight:bold}
-h1{font-size:29px;margin:12px 0}
-p{color:var(--muted);line-height:1.55}
-input{width:100%;padding:14px;background:#0a101a;
- border:1px solid var(--border);border-radius:9px;
- color:white;font-size:16px;outline:none}
-input:focus{border-color:var(--blue)}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:12px 0;
- scrollbar-width:none}
-.tabs button{flex-shrink:0;background:transparent;
- color:#aab7c8;border:1px solid transparent;
- border-radius:9px;padding:12px 15px}
-.tabs button.active{background:#183453;color:#65b5ff;
- border-color:#245a8e}
-.controls{display:flex;gap:20px;padding:15px 0;
- border-bottom:1px solid var(--border)}
-.controls button{background:none;border:0;color:#dce8f8}
-.connection{margin:17px -16px;padding:14px 16px;
- border-top:1px solid var(--border);
- border-bottom:1px solid var(--border);
- display:flex;align-items:center;justify-content:space-between}
-.status{border:1px solid var(--border);border-radius:20px;
- padding:8px 12px;font-size:13px;color:var(--muted)}
-.dot{display:inline-block;width:8px;height:8px;
- border-radius:50%;background:#e5ae49;margin-right:7px}
-.primary{background:var(--blue);color:white;border:0;
- padding:11px 18px;border-radius:8px;font-weight:bold}
-.page{display:none}
-.page.active{display:block}
-h2{font-size:23px;margin:25px 0 17px}
-.card{background:var(--panel);border:1px solid var(--border);
- border-radius:12px;padding:18px;margin:12px 0}
-.card h3{margin:0 0 9px;font-size:17px}
-.card p{margin:0}
-.feature{background:#151e2b;border:1px solid var(--border);
- border-radius:11px;padding:18px;margin:12px 0}
-.feature b{display:block;margin-bottom:8px}
-.feature small{color:var(--muted);line-height:1.5}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.grid button{background:var(--panel);border:1px solid var(--border);
- color:white;text-align:left;padding:17px;border-radius:11px}
-.grid button strong{display:block;color:#65b5ff;margin-bottom:8px}
-.bottom{position:fixed;bottom:0;left:0;right:0;
- display:flex;justify-content:space-around;gap:3px;
- background:#0d1420;border-top:1px solid var(--border);
- padding:10px 2px calc(10px + env(safe-area-inset-bottom))}
-.bottom button{background:none;border:0;color:#98a8bb;
- font-size:11px;min-width:0}
-.bottom button.active{color:#65b5ff}
-.bottom span{display:block;font-size:19px;margin-bottom:5px}
-.notice{font-size:12px;color:var(--muted);line-height:1.6;
- background:#101a29;padding:13px;border-radius:9px;margin-top:14px}
-.row{display:flex;justify-content:space-between;
- align-items:center;padding:13px 0;border-bottom:1px solid var(--border)}
-.row:last-child{border:0}
-@media(min-width:650px){.grid{grid-template-columns:repeat(3,1fr)}}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #050914;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px;
+  border-bottom: 1px solid #142b4c;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #168cff;
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: white;
+}
+
+.status {
+  color: #899bb5;
+  font-size: 12px;
+}
+
+main {
+  width: 90%;
+  max-width: 470px;
+  margin: 55px auto;
+}
+
+.panel {
+  background: #0a1426;
+  border: 1px solid #15345d;
+  border-radius: 17px;
+  padding: 28px 22px;
+  box-shadow: 0 0 35px #006aff15;
+}
+
+h1 {
+  text-align: center;
+  font-size: 29px;
+  margin: 5px 0 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #91a5c1;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.console {
+  margin: 28px 0;
+  background: #050b17;
+  border: 1px solid #174477;
+  border-radius: 13px;
+  padding: 22px 12px;
+  text-align: center;
+}
+
+.console-label {
+  color: #168cff;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.console-code {
+  font-size: 31px;
+  font-weight: bold;
+  letter-spacing: 9px;
+  margin: 17px 0;
+  color: white;
+}
+
+.waiting {
+  color: #9aacc4;
+  font-size: 12px;
+}
+
+label {
+  display: block;
+  margin: 22px 0 9px;
+  color: #c8d8ee;
+  font-size: 13px;
+}
+
+input {
+  width: 100%;
+  padding: 17px 12px;
+  background: #050b17;
+  border: 1px solid #24548a;
+  border-radius: 10px;
+  outline: none;
+  color: white;
+  font-size: 25px;
+  text-align: center;
+  letter-spacing: 9px;
+}
+
+input:focus {
+  border-color: #168cff;
+  box-shadow: 0 0 12px #168cff55;
+}
+
+button {
+  width: 100%;
+  margin-top: 17px;
+  padding: 16px;
+  background: #087cff;
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.98);
+}
+
+#message {
+  min-height: 35px;
+  margin-top: 17px;
+  text-align: center;
+  color: #8dbfff;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.info {
+  margin-top: 24px;
+  color: #8193ad;
+  font-size: 12px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #526782;
+  font-size: 11px;
+}
 </style>
 </head>
+
 <body>
+
 <header>
- <div class="logo"><span>xDEV</span>.BEST</div>
- <button class="menu" onclick="show('account')">☰</button>
+  <div class="logo">xDEV<span>.BEST</span></div>
+  <div class="status">PS5 COMPANION</div>
 </header>
+
 <main>
- <div class="intro">
-  <div class="eyebrow">PLAYSTATION COMMUNITY HUB</div>
-  <h1>Welcome to xDEV</h1>
-  <p>Your GTA Online companion dashboard.</p>
- </div>
+  <section class="panel">
 
- <input id="search" placeholder="Search xDEV..." oninput="filterCards()">
+    <h1>Connect Console</h1>
 
- <nav class="tabs" id="tabs">
-  <button class="active" onclick="category('profiles',this)">♧ Profiles</button>
-  <button onclick="category('files',this)">▤ Files</button>
-  <button onclick="category('account',this)">♙ Account</button>
-  <button onclick="category('activity',this)">☷ Activity</button>
- </nav>
+    <p class="subtitle">
+      Pair your PlayStation 5 with xDEV.
+      Enter the temporary code displayed
+      on your console.
+    </p>
 
- <div class="controls">
-  <button onclick="setMessage('Reconnect requires an established PS5 session.')">Reconnect</button>
-  <button onclick="setMessage('No active xDEV session to stop.')">Stop xDEV</button>
- </div>
+    <div class="console">
+      <div class="console-label">PLAYSTATION 5</div>
+      <div class="console-code">------</div>
+      <div class="waiting">
+        Your PS5 pairing code will appear on your TV.
+      </div>
+    </div>
 
- <div class="connection">
-  <span class="status"><i class="dot"></i>Not connected</span>
-  <button class="primary" onclick="show('connect')">Connect</button>
- </div>
+    <form id="pairForm">
+      <label for="pairCode">ENTER YOUR SIX-DIGIT CODE</label>
 
- <section id="profiles" class="page active">
-  <h2>Profiles</h2>
-  <div class="card">
-   <h3>Player profiles</h3>
-   <p>Organise your saved player information and profile files.</p>
-  </div>
-  <div class="grid">
-   <button onclick="show('player')"><strong>♙ Player</strong>Player information</button>
-   <button onclick="show('outfits')"><strong>♧ Outfits</strong>Outfit file library</button>
-   <button onclick="show('cars')"><strong>▱ Cars</strong>Vehicle file library</button>
-   <button onclick="show('stats')"><strong>▥ Stats</strong>Profile statistics</button>
-   <button onclick="show('unlocks')"><strong>◇ Unlocks</strong>Progress information</button>
-   <button onclick="show('session')"><strong>◎ Session</strong>Session information</button>
-  </div>
- </section>
+      <input
+        id="pairCode"
+        type="text"
+        inputmode="numeric"
+        autocomplete="one-time-code"
+        maxlength="6"
+        placeholder="000000"
+        required
+      >
 
- <section id="files" class="page">
-  <h2>Files</h2>
-  <div class="card">
-   <h3>Your file library</h3>
-   <p>Keep track of your own uploaded and exported files.</p>
-   <div class="row"><span>Saved profiles</span><b>0</b></div>
-   <div class="row"><span>Uploaded files</span><b>0</b></div>
-   <p>File uploads will be enabled after secure storage is configured.</p>
-  </div>
- </section>
+      <button type="submit">CONNECT TO PS5</button>
+    </form>
 
- 
-<section id="connect" class="page">
-  <h2>Connect your PS5</h2>
+    <div id="message">
+      Waiting for pairing code.
+    </div>
 
-  <div class="card">
-    <h3>Console connection</h3>
-    <p>Your phone and PS5 must be connected to the same Wi-Fi network.</p>
+    <div class="info">
+      Make sure your phone and PS5 are on the
+      same Wi-Fi network.
 
-    <label for="ps5ip">PS5 IP address</label>
-    <input
-      id="ps5ip"
-      type="text"
-      inputmode="decimal"
-      placeholder="192.168.1.100"
-      autocomplete="off"
-    >
+      <br><br>
 
-    <button class="primary"
-      style="width:100%;margin-top:14px"
-      onclick="connectPS5()">
-      CONNECT TO PS5
-    </button>
+      Only enter a code displayed by your own
+      xDEV console application.
+    </div>
 
-    <button class="secondary"
-      style="width:100%;margin-top:10px"
-      onclick="reconnectPS5()">
-      RECONNECT
-    </button>
-  </div>
-
-  <div class="card">
-    <h3>Connection status</h3>
-    <div id="ps5status">● Not connected</div>
-    <p id="ps5message">Enter your PS5 IP address to begin.</p>
-  </div>
-
-  <div class="notice">
-    This screen currently validates the IP address only.
-    Real PS5 communication requires a compatible console
-    service and its documented connection protocol.
-  </div>
-</section>
-
-  <h2>Account</h2>
-  <div class="card">
-   <h3>xDEV account</h3>
-   <p>Account registration, login and device management.</p>
-   <button class="primary" onclick="setMessage('Account service is not configured yet.')">Account login</button>
-  </div>
- </section>
-
- <section id="activity" class="page">
-  <h2>Activity</h2>
-  <div class="card">
-   <h3>Recent activity</h3>
-   <p id="activityMessage">No activity recorded yet.</p>
-  </div>
- </section>
-
- <section id="connect" class="page">
-  <h2>Connect PS5</h2>
-  <div class="card">
-   <h3>Device pairing</h3>
-   <p>Enter a pairing code supplied by a compatible, authorised console-side service.</p>
-   <input id="code" inputmode="numeric" maxlength="6" placeholder="Six-digit code">
-   <button class="primary" style="width:100%;margin-top:12px"
-    onclick="pair()">Submit code</button>
-   <div class="notice" id="pairMessage">No console connection established.</div>
-  </div>
-  <div class="notice">Pairing is a visual placeholder. A verified console service and secure backend are required for real connections.</div>
- </section>
-
- <section id="player" class="page"><h2>Player</h2><div class="card"><p>Player profile information will appear here after a supported connection is configured.</p></div></section>
- <section id="outfits" class="page"><h2>Outfits</h2><div class="card"><p>Personal outfit file organisation.</p></div></section>
- <section id="cars" class="page"><h2>Cars</h2><div class="card"><p>Personal vehicle profile files.</p></div></section>
- <section id="stats" class="page"><h2>Stats</h2><div class="card"><p>View and organise saved profile statistics.</p></div></section>
- <section id="unlocks" class="page"><h2>Unlocks</h2><div class="card"><p>Track legitimate game progression and achievements.</p></div></section>
- <section id="session" class="page"><h2>Session</h2><div class="card"><p>View connection and session status.</p></div></section>
-
- <div class="notice" id="message" aria-live="polite">
-  xDEV preview — account services and PS5 integration are not yet connected.
- </div>
+  </section>
 </main>
 
-<nav class="bottom">
- <button class="active" onclick="show('profiles',this)"><span>⌂</span>Home</button>
- <button onclick="show('player',this)"><span>♙</span>Player</button>
- <button onclick="show('connect',this)"><span>⌁</span>Connect</button>
- <button onclick="show('files',this)"><span>▤</span>Files</button>
- <button onclick="show('account',this)"><span>◎</span>Account</button>
-</nav>
+<footer>
+  xDEV BEST · CONSOLE COMPANION
+</footer>
 
-function connectPS5() {
-  const ip = document.getElementById('ps5ip').value.trim();
-  const status = document.getElementById('ps5status');
-  const message = document.getElementById('ps5message');
+<script>
+const form = document.getElementById("pairForm");
+const code = document.getElementById("pairCode");
+const message = document.getElementById("message");
 
-  const validIP = /^(?:(?:25[0-5]|2[0-4]\d|1?\d?\d)\.){3}(?:25[0-5]|2[0-4]\d|1?\d?\d)$/;
+code.addEventListener("input", () => {
+  code.value = code.value.replace(/\D/g, "").slice(0, 6);
+});
 
-  if (!validIP.test(ip)) {
-    status.textContent = '● Invalid IP address';
-    status.style.color = '#ff6464';
-    message.textContent = 'Enter a valid PS5 IPv4 address.';
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  if (!/^\d{6}$/.test(code.value)) {
+    message.textContent = "Please enter a valid six-digit code.";
     return;
   }
 
-  status.textContent = '● IP address accepted';
-  status.style.color = '#168cff';
   message.textContent =
-    'IP address saved for connection setup. Actual PS5 communication is not configured yet.';
-}
-
-function reconnectPS5() {
-  connectPS5();<script>
-const pages=['profiles','files','account','activity','connect',
- 'player','outfits','cars','stats','unlocks','session'];
-
-function show(id,button){
- pages.forEach(p=>document.getElementById(p).classList.remove('active'));
- document.getElementById(id).classList.add('active');
- document.querySelectorAll('.bottom button').forEach(b=>b.classList.remove('active'));
- if(button && button.closest('.bottom')) button.classList.add('active');
- window.scrollTo(0,0);
-}
-function category(id,button){
- document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
- button.classList.add('active');
- show(id);
-}
-function setMessage(msg){
- document.getElementById('message').textContent=msg;
-}
-function pair(){
- const code=document.getElementById('code').value.trim();
- const msg=document.getElementById('pairMessage');
- if(!/^[0-9]{6}$/.test(code)){
-  msg.textContent='Please enter a valid six-digit code.';
-  return;
- }
- msg.textContent='Preview only: no PS5 connection has been made.';
-}
-function filterCards(){
- const q=document.getElementById('search').value.toLowerCase();
- document.querySelectorAll('.grid button').forEach(card=>{
-  card.style.display=card.textContent.toLowerCase().includes(q)?'':'none';
- });
-}
+    "Code entered. The xDEV pairing server is not configured yet. No console connection has been made.";
+});
 </script>
+
 </body>
 </html>
